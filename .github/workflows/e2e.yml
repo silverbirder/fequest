@@ -12,7 +12,7 @@ permissions:
 jobs:
   e2e:
     name: Run e2e tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
       AUTH_GOOGLE_ID: dummy-google-id
