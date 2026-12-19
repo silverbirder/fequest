@@ -30,7 +30,9 @@ export const startUser = async (
   const userContainer = await GenericContainer.fromDockerfile(
     repoRoot,
     userDockerfilePath,
-  ).build("fequest-user", { deleteOnExit: true });
+  )
+    .withBuildArgs({ SKIP_ENV_VALIDATION: "1" })
+    .build("fequest-user", { deleteOnExit: true });
 
   const container = await userContainer
     .withEnvironment({

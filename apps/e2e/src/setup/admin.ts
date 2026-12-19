@@ -30,7 +30,9 @@ export const startAdmin = async (
   const adminContainer = await GenericContainer.fromDockerfile(
     repoRoot,
     adminDockerfilePath,
-  ).build("fequest-admin", { deleteOnExit: true });
+  )
+    .withBuildArgs({ SKIP_ENV_VALIDATION: "1" })
+    .build("fequest-admin", { deleteOnExit: true });
 
   const container = await adminContainer
     .withEnvironment({

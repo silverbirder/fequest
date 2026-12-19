@@ -32,6 +32,7 @@ COPY --from=prepare /app/out/full/ .
 # ARG TURBO_TOKEN
 # ENV TURBO_TOKEN=$TURBO_TOKEN
  
+ARG SKIP_ENV_VALIDATION
 RUN pnpm turbo build
  
 # ---
