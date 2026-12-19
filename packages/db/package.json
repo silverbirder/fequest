@@ -17,7 +17,7 @@
     "./migrate": "./src/migrate.ts"
   },
   "dependencies": {
-    "drizzle-orm": "^0.41.0",
+    "drizzle-orm": "0.45.4",
     "postgres": "^3.4.4"
   },
   "peerDependencies": {
