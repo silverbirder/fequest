@@ -10,10 +10,10 @@
   "dependencies": {
     "@tailwindcss/postcss": "^4.1.11",
     "@vitejs/plugin-react": "^5.1.0",
-    "@vitest/browser-playwright": "^4.0.15",
+    "@vitest/browser-playwright": "^4.1.12",
     "playwright": "~1.57.0",
-    "vitest": "^4.0.15",
-    "vitest-browser-react": "^2.0.2",
-    "vite-plugin-storybook-nextjs": "^3.1.2"
+    "vite-plugin-storybook-nextjs": "^3.1.2",
+    "vitest": "^4.1.12",
+    "vitest-browser-react": "^2.0.2"
   }
 }
