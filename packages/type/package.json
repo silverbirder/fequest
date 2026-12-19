@@ -11,13 +11,12 @@
     "test": "vitest run",
     "test:watch": "vitest"
   },
-  "dependencies": {},
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
     "@types/node": "^22.15.3",
     "eslint": "^9.38.0",
     "typescript": "5.9.2",
-    "vitest": "^4.0.15"
+    "vitest": "^4.1.12"
   }
 }
